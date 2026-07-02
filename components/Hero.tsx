@@ -71,7 +71,7 @@ export default function Hero() {
             {/* The Headshot */}
             <div className="relative w-full h-full rounded-full overflow-hidden border-4 border-zinc-950 bg-zinc-900">
               <Image
-                src="/profile.jfif"
+                src="/profile.jpg"
                 alt="Rushang Gajera Profile Photo"
                 fill
                 priority
